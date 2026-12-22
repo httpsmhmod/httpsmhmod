@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./banner.svg" alt="Mahmoud Hamada - Web Penetration Testing" width="100%"/>
+<img src="./banner.svg?v=2" alt="Mahmoud Hamada - Web Penetration Testing" width="100%"/>
 
 <br/>
 
