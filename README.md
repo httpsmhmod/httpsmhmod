@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./banner.svg?v=4" alt="This is MAHMOUD - Web Penetration Testing" width="100%"/>
+<img src="./banner.svg?v=2" alt="This is MAHMOUD - Web Penetration Testing" width="100%"/>
 
 <br/>
 
