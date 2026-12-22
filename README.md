@@ -25,6 +25,18 @@
 ### [🔐 SecureNote-Hub](https://github.com/httpsmhmod/SecureNote-Hub)
 Multi-user note-taking web app built with **PHP & MySQL**, with session-based authentication and input sanitization.
 
+## 📝 Write-ups
+
+- 🥒 [Pickle Rick (TryHackMe)](https://github.com/httpsmhmod/web-security-writeups/tree/main/pickle-rick): source review, enumeration, command execution and privilege escalation
+
+## 🐍 Contribution Snake
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/httpsmhmod/httpsmhmod/output/snake.svg" alt="Contribution snake" width="100%"/>
+
+</div>
+
 ---
 
 <div align="center">
