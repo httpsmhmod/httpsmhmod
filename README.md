@@ -9,7 +9,7 @@
 
 </div>
 
-## 🛡️ Arsenal
+##  Arsenal
 
 <div align="center">
 
@@ -20,14 +20,14 @@
 
 </div>
 
-## 🚀 Featured Project
+##  Featured Project
 
-### [🔐 SecureNote-Hub](https://github.com/httpsmhmod/SecureNote-Hub)
+### [ SecureNote-Hub](https://github.com/httpsmhmod/SecureNote-Hub)
 Multi-user note-taking web app built with **PHP & MySQL**, with session-based authentication and input sanitization.
 
-## 📝 Write-ups
+##  Write-ups
 
-- 🥒 [Pickle Rick (TryHackMe)](https://github.com/httpsmhmod/web-security-writeups/tree/main/pickle-rick): source review, enumeration, command execution and privilege escalation
+-  [Pickle Rick (TryHackMe)](https://github.com/httpsmhmod/web-security-writeups/tree/main/pickle-rick): source review, enumeration, command execution and privilege escalation
 
 ## 🐍 Contribution Snake
 
